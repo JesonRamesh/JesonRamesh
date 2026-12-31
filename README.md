@@ -92,7 +92,7 @@ Optical flow-guided background reconstruction pipeline. SAM 2 tracks the subject
 **[Red Light Violation Detector](https://github.com/JesonRamesh/Red-Light-Violation-Detection)**
 `Python` `OpenCV`
 
-92% accuracy stop-line crossing detection across 200+ real-world traffic samples. Built to run on edge hardware.
+Prototype that tracks vehicles with a fine-tuned YOLOv8n (0.71 mAP@0.5) and flags any that cross the stop line on red, saving an image of each one.
 
 </td>
 </tr>
@@ -102,7 +102,7 @@ Optical flow-guided background reconstruction pipeline. SAM 2 tracks the subject
 **[Real-Time Digital Twin Avatar](https://github.com/JesonRamesh/FLAME-Avatar-Driver)**
 `MediaPipe` `FLAME` `PyTorch`
 
-68 facial landmarks to deformable 3D mesh at 30+ FPS on CPU. Sub-50ms latency via model quantisation. No GPU required.
+468 facial landmarks to a deformable 3D head mesh at 30+ FPS on an M1 MacBook. No GPU required.
 
 </td>
 <td width="50%" valign="top">
